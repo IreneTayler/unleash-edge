@@ -38,7 +38,7 @@ jobs:
       - name: Setup docker buildx
         uses: docker/setup-buildx-action@v3
       - name: Docker meta configuration (set image and tag)
-        uses: docker/metadata-action@v5
+        uses: docker/metadata-action@v6
         id: meta
         with:
           images: |
